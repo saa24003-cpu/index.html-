@@ -1,0 +1,55 @@
+/* 全体のリセットと背景色 */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f4f9f4; /* 薄い緑色で農業っぽさを演出 */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ヘッダーのデザイン */
+header {
+    background-color: #2e7d32; /* 濃い緑 */
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+/* メイン部分の枠組み */
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* 各セクション共通のスタイル */
+section {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 8px; /* 角を丸くする */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* 軽い影をつける */
+}
+
+h2 {
+    color: #2e7d32;
+    border-bottom: 2px solid #81c784;
+    padding-bottom: 0.5rem;
+}
+
+/* 成長記録のカードデザイン */
+.diary-card {
+    border-left: 4px solid #81c784;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* フッター */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+    font-size: 0.9rem;
+}
